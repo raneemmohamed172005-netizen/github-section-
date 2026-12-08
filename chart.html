@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project Visualization</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <h2>Project Progress Visualization</h2>
+    <canvas id="myChart" width="400" height="200"></canvas>
+    <script>
+        const ctx = document.getElementById('myChart');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Planning', 'Database', 'Frontend', 'Testing'],
+                datasets: [{
+                    label: 'Completion %',
+                    data: [100, 80, 60, 20],
+                    backgroundColor: '#4CAF50'
+                }]
+            }
+        });
+    </script>
+</body>
+</html>
